@@ -522,8 +522,8 @@ class $modify(BufPlayLayer, PlayLayer) {
         (void)self.setHookPriority("PlayLayer::playEndAnimationToPos", -1000000);
     }
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
         s_sim.init();
         configureDebugOverlay(this, Mod::get()->getSettingValue<bool>("debug-overlay"));
         return true;
