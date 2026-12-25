@@ -1,0 +1,18 @@
+{
+    "geode": "6.0.0",
+    "gd": { "win": "2.2091", "android": "2.2091" },
+    "version": "v1.1.0",
+    "id": "ai.predictivebuffer",
+    "name": "Predictive Input Buffer",
+    "description": "Trajectory-based press and wave release input buffer.",
+    "developers": ["lilWC", "n1tr0rmx_"],
+    "settings": {
+        "enabled": { "type": "bool", "name": "Buffer activado", "default": true },
+        "ticks-normal": { "type": "int", "name": "Ticks (Normal)", "default": 2, "min": 0, "max": 48 },
+        "ticks-wave": { "type": "int", "name": "Ticks (Wave)", "default": 2, "min": 0, "max": 24 },
+        "debug-overlay": { "type": "bool", "name": "Log en pantalla", "default": false },
+        "show-console": { "type": "bool", "name": "Mostrar consola", "default": false, "platforms": ["win"] },
+        "menu-keybind": { "type": "keybind", "name": "Abrir menu", "default": "F7", "platforms": ["win"] },
+        "cycle-keybind": { "type": "keybind", "name": "Cambiar preset", "default": "F6", "platforms": ["win"] }
+    }
+}
